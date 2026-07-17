@@ -1,12 +1,15 @@
-# Icon Audit
+# Component Audit
 
 ## Objetivo
 
-Auditar a implementação de ícones do componente atualmente selecionado no Figma utilizando o Figma MCP.
+Auditar o componente atualmente selecionado no Figma utilizando o Figma MCP, com foco na implementação dos ícones.
 
-Esta skill apenas analisa o componente e gera um relatório.
+Esta skill apenas analisa o componente e gera um relatório técnico.
 
 Nenhuma alteração deve ser realizada no arquivo.
+
+
+
 
 ## Escopo
 

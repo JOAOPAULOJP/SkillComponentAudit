@@ -1,6 +1,6 @@
-# Icon Audit
+# Component Audit
 
-Primeira skill para Design System utilizando Codex + Figma MCP.
+Skill para Design System utilizando Codex + Figma MCP.
 
 ## Objetivo
 
@@ -13,9 +13,7 @@ Esta primeira versão apenas analisa o componente e gera um relatório. Nenhuma 
 - Se existe um componente selecionado.
 - Se existem instâncias do componente `Icon`.
 - Se existem textos utilizando Material Symbols.
-- Quantidade de ícones encontrados.
 - Propriedades relacionadas aos ícones.
-- Recomendações de padronização, quando aplicável.
 
 ## O que a skill NÃO faz
 
@@ -34,7 +32,7 @@ Esta primeira versão apenas analisa o componente e gera um relatório. Nenhuma 
 5. Solicite:
 
 ```
-Execute a skill Icon Audit no componente selecionado.
+Execute a skill Component Audit no componente selecionado.
 ```
 
 ## Resultado esperado
@@ -42,7 +40,5 @@ Execute a skill Icon Audit no componente selecionado.
 A skill retorna um relatório contendo:
 
 - Nome do componente.
-- Estrutura encontrada.
 - Tipo de implementação dos ícones.
 - Propriedades identificadas.
-- Recomendações, quando existirem.
